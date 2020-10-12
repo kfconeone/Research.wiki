@@ -1,4 +1,4 @@
-# 此為Javascript資源彙總
+# 此為ASP.NET Core (C#)資源彙總
 
 ## Basic
 [WebAPI + EF Core(MySQL)](https://github.com/DashingDigit001/EF-WEBAPI) :  
